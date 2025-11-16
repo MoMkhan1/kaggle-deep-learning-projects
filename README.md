@@ -38,9 +38,10 @@ matplotlib
 scikit-learn
 tensorflow
 
-🔗 Certificate & Verification
+🔗Certificate Verification
 
-View my Kaggle Certificate
+View and verify certificate:
+https://www.kaggle.com/learn/certification/mohammedzaman123/intro-to-deep-learning
 ⚡ Usage Instructions
 
     Clone the repository:
